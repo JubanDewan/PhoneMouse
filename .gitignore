@@ -1,0 +1,24 @@
+# Rust build artifacts
+pc-server/target/
+**/*.rs.bk
+
+# Android build artifacts & local signing keystores (never commit private keys)
+android-app/build/
+*.jks
+*.keystore
+*.p12
+*.pem
+local.properties
+
+# Compiled release binaries (distributed via GitHub Releases)
+dist/
+*.exe
+*.apk
+*.apk.idsig
+*.aab
+
+# Editor & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

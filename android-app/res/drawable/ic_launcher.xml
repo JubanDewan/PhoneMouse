@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background rounded square -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M24,6h60c9.9,0 18,8.1 18,18v60c0,9.9 -8.1,18 -18,18H24c-9.9,0 -18,-8.1 -18,-18V24c0,-9.9 8.1,-18 18,-18z" />
+    <!-- White touchpad panel -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,22h42c3.3,0 6,2.7 6,6v34c0,3.3 -2.7,6 -6,6H26c-3.3,0 -6,-2.7 -6,-6V28c0,-3.3 2.7,-6 6,-6z" />
+    <!-- Right scroll strip -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M80,22h4c2.2,0 4,1.8 4,4v38c0,2.2 -1.8,4 -4,4h-4c-2.2,0 -4,-1.8 -4,-4V26c0,-2.2 1.8,-4 4,-4z" />
+    <!-- Left button -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M24,74h27c2.2,0 4,1.8 4,4v6c0,2.2 -1.8,4 -4,4H24c-2.2,0 -4,-1.8 -4,-4v-6c0,-2.2 1.8,-4 4,-4z" />
+    <!-- Right button -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M61,74h23c2.2,0 4,1.8 4,4v6c0,2.2 -1.8,4 -4,4H61c-2.2,0 -4,-1.8 -4,-4v-6c0,-2.2 1.8,-4 4,-4z" />
+    <!-- Cursor arrow -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M39,34l18,11l-7.5,2.2L46.5,55L39,34z" />
+</vector>
